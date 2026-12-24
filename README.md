@@ -5,8 +5,9 @@ R package needs for its legacy engine, `pdc_engine_jar()`. ProtDCal 4.5 is
 available from no other source, so it is distributed here.
 
 ```r
-# install.packages("pak")
-pak::pak("ruizblanco/protdcaljar")
+install.packages("remotes")
+remotes::install_github("ruizblanco/r-protdcal")   # protdcal, if not installed yet
+remotes::install_github("ruizblanco/protdcaljar")
 
 library(protdcal)
 seqs <- c(p1 = "MKTAYIAKQRQISFVKSHFSRQ")
@@ -15,7 +16,14 @@ pdc_calculate(seqs, "Mw_NO_PRT_N1", engine = pdc_engine_jar())
 
 `pdc_engine_jar()` and `pdc_engine()` find the program here when no path is
 given. The R engine of protdcal (the default) needs neither this package nor
-Java. The legacy engine needs Java 8 or later.
+Java. The legacy engine needs Java 8 or later, found on the system path or
+given with `pdc_engine_jar(java = "path/to/java")`; `pdc_doctor(pdc_engine())`
+checks the installation.
+
+`pak::pak("ruizblanco/protdcaljar")` works as well on macOS and Linux, and on
+Windows with [Rtools](https://cran.r-project.org/bin/windows/Rtools/)
+installed. Without Rtools, pak refuses on Windows to install packages from
+GitHub, even packages without compiled code such as this one; use remotes.
 
 ## Contents
 
