@@ -1,0 +1,29 @@
+Files and their licenses
+========================
+
+inst/java/ProtDCal.jar
+inst/java/parameter.cfg, inst/java/groups.gdm, inst/java/PropertyIndices.idx
+    ProtDCal 4.5. Copyright (c) Bruno Ruiz-Blanco and the authors of
+    ProtDCal (Ruiz-Blanco, Paz, Green and Marrero-Ponce, BMC Bioinformatics
+    16:162, 2015). Released under the MIT license (LICENSE.md) by agreement
+    of all its authors.
+
+inst/java/lib/Jama-1.0.2.jar
+    JAMA, a Java matrix package, version 1.0.2, by The MathWorks and the
+    National Institute of Standards and Technology. Released into the public
+    domain by its authors.
+
+inst/java/lib/cdk-1-5-10.jar
+    The Chemistry Development Kit (CDK) 1.5.10, the unmodified bundle
+    released by the CDK project on 2014-12-30. The CDK is licensed under the
+    GNU Lesser General Public License, version 2.1 or later
+    (inst/licenses/LGPL-2.1). The bundle includes third-party libraries
+    under their own licenses (among them Apache License 2.0, LGPL, MIT and
+    BSD-style licenses); their license and notice files are kept inside the
+    JAR (META-INF/ and license/). The source code of this release is
+    available from the CDK project: https://github.com/cdk/cdk (tag
+    cdk-1.5.10). The library is shipped as a separate file, which may be
+    replaced by another build of the same release.
+
+The MIT license of this package covers the files of ProtDCal only; the two
+libraries keep the licenses given above.

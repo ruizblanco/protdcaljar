@@ -1,0 +1,27 @@
+Package: protdcaljar
+Type: Package
+Title: The ProtDCal 4.5 Program for the 'protdcal' Package
+Version: 4.5.0
+Authors@R: c(
+    person("Bruno", "Ruiz-Blanco", email = "ybruizblanco@gmail.com",
+        role = c("aut", "cre", "cph")),
+    person("The CDK developers", role = "cph",
+        comment = "Chemistry Development Kit 1.5.10, inst/java/lib/cdk-1-5-10.jar"))
+Description: Ships the command-line files of ProtDCal 4.5 (Ruiz-Blanco et al.
+    2015) <doi:10.1186/s12859-015-0586-0>: the program, the two Java
+    libraries it loads when run without its graphical interface, and its
+    resource files. The 'protdcal' package finds them here and runs them as
+    its legacy engine, to reproduce descriptor values of ProtDCal 4. The
+    package contains no R functions.
+License: MIT + file LICENSE
+Copyright: See inst/COPYRIGHTS. The CDK library keeps its own licenses.
+Depends:
+    R (>= 4.1.0)
+Suggests:
+    digest,
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+SystemRequirements: Java 8 or later
+Encoding: UTF-8
+URL: https://github.com/ruizblanco/protdcaljar
+BugReports: https://github.com/ruizblanco/protdcaljar/issues
